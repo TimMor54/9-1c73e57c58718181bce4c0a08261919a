@@ -1,0 +1,751 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>Сельское хозяйство крупнейших стран (9)</title><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
+
+body {
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
+
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+/* Override strong tags inside headings to maintain consistent weight */
+h1 strong,
+h2 strong,
+h3 strong {
+	font-weight: 600;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 10px;
+	padding: 1rem;
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.collection-content td {
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.column-list {
+	display: flex;
+	gap: 46px;
+}
+
+.column {
+	min-width: 0;
+	overflow: hidden;
+}
+
+.column > *:first-child {
+	margin-top: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding: 0.125rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+	border-collapse: collapse;
+}
+
+table {
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+	margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.callout img.notion-static-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.callout p {
+	margin: 0;
+}
+
+.callout h1,
+.callout h2,
+.callout h3 {
+	margin: 0 0 0.6rem;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	transform: scale(1.5);
+	margin-right: 0.6em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+blockquote.quote-large {
+	font-size: 1.25em;
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	display: block;
+	position: relative;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	overflow: hidden;
+	max-height: 4.5em;
+	word-break: break-word;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.highlight-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.highlight-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.highlight-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.highlight-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.highlight-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.highlight-default_background {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray_background {
+	background: rgba(42, 28, 0, 0.07);
+}
+.highlight-brown_background {
+	background: rgba(139, 46, 0, 0.086);
+}
+.highlight-orange_background {
+	background: rgba(224, 101, 1, 0.129);
+}
+.highlight-yellow_background {
+	background: rgba(211, 168, 0, 0.137);
+}
+.highlight-teal_background {
+	background: rgba(0, 100, 45, 0.09);
+}
+.highlight-blue_background {
+	background: rgba(0, 124, 215, 0.094);
+}
+.highlight-purple_background {
+	background: rgba(102, 0, 178, 0.078);
+}
+.highlight-pink_background {
+	background: rgba(197, 0, 93, 0.086);
+}
+.highlight-red_background {
+	background: rgba(223, 22, 0, 0.094);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.block-color-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.block-color-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.block-color-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.block-color-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.block-color-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.block-color-default_background {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray_background {
+	background: rgba(240, 239, 237, 1);
+}
+.block-color-brown_background {
+	background: rgba(245, 237, 233, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 235, 222, 1);
+}
+.block-color-yellow_background {
+	background: rgba(249, 243, 220, 1);
+}
+.block-color-teal_background {
+	background: rgba(232, 241, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(229, 242, 252, 1);
+}
+.block-color-purple_background {
+	background: rgba(243, 235, 249, 1);
+}
+.block-color-pink_background {
+	background: rgba(250, 233, 241, 1);
+}
+.block-color-red_background {
+	background: rgba(252, 233, 231, 1);
+}
+.select-value-color-default { background-color: rgba(42, 28, 0, 0.07); }
+.select-value-color-gray { background-color: rgba(28, 19, 1, 0.11); }
+.select-value-color-brown { background-color: rgba(127, 51, 0, 0.156); }
+.select-value-color-orange { background-color: rgba(196, 88, 0, 0.203); }
+.select-value-color-yellow { background-color: rgba(209, 156, 0, 0.282); }
+.select-value-color-green { background-color: rgba(0, 96, 38, 0.156); }
+.select-value-color-blue { background-color: rgba(0, 118, 217, 0.203); }
+.select-value-color-purple { background-color: rgba(92, 0, 163, 0.141); }
+.select-value-color-pink { background-color: rgba(183, 0, 78, 0.152); }
+.select-value-color-red { background-color: rgba(206, 24, 0, 0.164); }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style></head><body><article id="1c73e57c-5871-8181-bce4-c0a08261919a" class="page sans"><header><img class="page-cover-image" src="Agricultural_Fields_near_Perdizes_Minas_Gerais_Brazil.jfif" style="object-position:center 0%"/><div class="page-header-icon page-header-icon-with-cover"><img class="icon" src="wheat-harvest.svg"/></div><h1 class="page-title" dir="auto">Сельское хозяйство крупнейших стран (9)</h1><p class="page-description" dir="auto"></p></header><div class="page-body"><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-81e6-8ae6-eff053cff894" class="">Рекомендуемые источники:</h2></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8133-8636-e481f1099d91" class=""><a href="https://ru.theglobaleconomy.com/rankings">https://ru.theglobaleconomy.com/rankings</a> (по сути, причесанные и человекочитабельные данные ФАО по основным показателям)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-819a-bb33-c3c3e9f0292a" class=""><a href="https://www.fao.org/faostat/ru/#data">https://www.fao.org/faostat/ru/#data</a> (база и основа, но для уверенного пользования нужно обладать ненулевыми знаниями в сфере анализа данных)</p></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-81c0-8036-e956ee99451d" class="">США</h2></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-816b-81d4-e1ecc53a54d7" class="image" style="text-align:left"><a href="image.png"><img style="width:624px" src="image.png"/></a><figcaption>Штаты США для справки</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-812b-8b22-cfaf756abfe5" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-814c-a198-df2997896237" class=""><strong><span style="border-bottom:0.05em solid">США - крупнейший в мире экспортер продовольственных товаров</span></strong>, даже учитывая немаленькое население. Это достигается в основном благодаря высокой степени механизации с/х, научным разработкам в этой области, внесению удобрений и пестицидов.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8134-9fda-eddf108e1e6e" class="">Северные границы страны проходят примерно по широте севера Краснодарского края, поэтому с агроклиматическими условиями проблем в стране тоже нет. </p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8108-9359-e9436c428161" class=""><strong><span style="border-bottom:0.05em solid">Доля сельскохозяйственных угодий составляет более 40% площади страны.</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ad-8486-f44857f13820" class=""><strong><span style="border-bottom:0.05em solid">Основным типом ведения хозяйства являются крупные фермы.</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8109-af6f-ffe3cad72294" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8179-9f82-cae5e3f7a00a" class="">В структуре сельскохозяйственного производства<strong><span style="border-bottom:0.05em solid"> животноводство немного преобладает над растениеводством</span></strong> (примерно 55 на 45).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81da-94fb-eb75c7bf7edc" class=""><strong><span style="border-bottom:0.05em solid">США - крупнейший мировой производитель говядины и мяса птицы</span></strong> (по производству свинины, правда, в пять раз уступает Китаю)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-812f-8455-cd6494790ca6" class="">Потребление мяса в стране - одно из самых высоких в мире (по данным ФАО, больше мяса, чем в США, едят только жители Гонконга). </p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8159-9d9b-f812b07fa977" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8138-9867-eb9796fb7338" class=""><strong><span style="border-bottom:0.05em solid">Основной земледельческий район страны - Великие равнины</span></strong> (к востоку от Скалистых гор и к западу от Великих Озёр). </p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d1-8589-c02d2c9b5088" class="">Восточную (более влажную) часть Великих равнин (штаты Айова, Иллинойс, Индиана, Мичиган и окружающие их районы других штатов) называют <strong><span style="border-bottom:0.05em solid">кукурузным поясом</span></strong>. Это основной район производства кукурузы (США выращивают более 40% всей кукурузы в мире, являясь страной-лидером по ее выращиванию), а также сои (еще 10 лет назад США были мировым лидером и здесь, но в последние годы пальма первенства отошла Бразилии, но США по прежнему производят более 30% всей сои в мире). </p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8152-8732-d38f2d5cf3b0" class="">Западная же часть Великих равнин называется <strong><span style="border-bottom:0.05em solid">Пшеничным поясом</span></strong>. В штатах Северная и Южная Дакота, Монтана преобладает яровая пшеница, а в штатах Канзас, Небраска и Техас - озимая (так как зимы там мягче)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81e8-b5cd-f49033246c49" class="">Западное побережье (в первую очередь штат Калифорния с его Средиземноморским климатом) являются важным районом производства плодово-овощных культур</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8129-ab28-e216319bd2c4" class="">Штаты Юга являются крупными производителями хлопка (3 место в мире), табака (4), риса, цитрусовых (5).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-817d-b6a5-d2c2efc79ea0" class="">Три мегалополиса и окружающие их территории являются районами молочного скотоводства, выращивания овощей и фруктов (потребительский фактор).</p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81d9-836f-cf0c7f800f1f" class="image" style="text-align:left"><a href="image%201.png"><img style="width:624px" src="image%201.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-810d-b4f6-d735d7414de8" class=""><strong><span style="border-bottom:0.05em solid">Ведущие штаты-производители основных с/х культур</span></strong></p></div><div style="display:contents" dir="ltr"><table id="1c73e57c-5871-8188-9e2e-db1c9f488337" class="simple-table"><tbody><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-812a-a95c-c364355cb58a"><th id="rPSq" class="simple-table-header-color simple-table-header">Пшеница</th><td id="=_dD" class="">Канзас, Северная Дакота, Вашингтон</td></tr></div><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-81ac-b16d-d2e71650f7fc"><th id="rPSq" class="simple-table-header-color simple-table-header">Кукуруза (маис)</th><td id="=_dD" class="">Айова, Иллинойс</td></tr></div><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-8129-a8ad-ce371bd58917"><th id="rPSq" class="simple-table-header-color simple-table-header">Соя</th><td id="=_dD" class="">Иллинойс, Айова</td></tr></div><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-81d8-b406-d99500459a76"><th id="rPSq" class="simple-table-header-color simple-table-header">Табак</th><td id="=_dD" class="">Северная Каролина, Кентукки, Теннеси, Вирджиния</td></tr></div><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-8183-ab11-c4f72a90442f"><th id="rPSq" class="simple-table-header-color simple-table-header">Рис</th><td id="=_dD" class="">Арканзас, Калифорния</td></tr></div><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-810c-92c8-dedb3481e7f2"><th id="rPSq" class="simple-table-header-color simple-table-header">Хлопок</th><td id="=_dD" class="">Техас</td></tr></div><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-81af-8807-d71c1fabaed3"><th id="rPSq" class="simple-table-header-color simple-table-header">Фрукты </th><td id="=_dD" class="">Калифорния</td></tr></div><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-811a-a2ef-f52cdb353a26"><th id="rPSq" class="simple-table-header-color simple-table-header">Отдельно цитрусовые</th><td id="=_dD" class="">Флорида</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-818a-93e7-e692b2f2770c" class="">
+</p></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-81f8-9ad4-f3236926d571" class="">Бразилия</h2></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8104-b8ad-ec1cb997a1cf" class="">Сельское хозяйство исторически являлось одной из основ экономики Бразилии.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b6-928e-cf591cb7a76b" class="">Сейчас в этой отрасли занято более 10% трудоспособного населения (за последние 20 лет это число сократилось вдвое), а доля с/х в ВВП близка к 5%.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a5-9627-e7c3190101bd" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b8-ab82-cb6033e3f20c" class=""><strong><span style="border-bottom:0.05em solid">Страна является мировым лидером по производству:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8142-83d1-e11258af3f4a" class="bulleted-list"><li style="list-style-type:disc">Сои</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-810e-9926-c559601bc6f0" class="bulleted-list"><li style="list-style-type:disc">Сахарного тростника (и сахара)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81b3-8aac-c69e5c692aee" class="bulleted-list"><li style="list-style-type:disc">Кофе</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81f4-bfe3-eb4efde1bc24" class="bulleted-list"><li style="list-style-type:disc">Цитрусовых. </li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8196-92aa-d03d5d464336" class="">Также входит в тройку стран-лидеров по производству кукурузы, бобовых, табака, хлопка, бананов и других культур, а также говядины, свинины, мяса птицы.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f9-8823-e8da5b9b3004" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-815f-bf70-fea1ec4837ab" class=""><strong><span style="border-bottom:0.05em solid">Сельское хозяйство Бразилии в очень значительной степени ориентировано на экспорт.</span></strong> Доля продукции с/х в структуре экспорта из страны составляет более 30%. Бразилия - крупнейший в мире экспортер говядины, мяса птицы, соевых бобов, сахара, целлюлозы, табака, кофе и пр. Главные партнеры по экспорту - страны ЕС (Нидерланды, в первую очередь) и Китай.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b0-9ce3-e2c5b478a987" class="">
+</p></div><div style="display:contents" dir="auto"><div id="1c73e57c-5871-8146-b4b9-fd2caa1db25b" class="column-list"><div style="display:contents" dir="auto"><div id="1c73e57c-5871-817d-a4a9-ee0eea62e5b3" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81b2-b3f8-ebc359c17b81" class="image" style="text-align:left"><a href="image%202.png"><img style="width:384px" src="image%202.png"/></a><figcaption>Климатические зоны Бразилии по Кеппену для справки</figcaption></figure></div></div></div><div style="display:contents" dir="auto"><div id="1c73e57c-5871-81c8-8818-f9fa2926cadf" style="width:49.99999999999999%" class="column"><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8150-923f-f0c624b2ad7c" class="image"><a href="image%203.png"><img style="width:341.4270935058594px" src="image%203.png"/></a><figcaption>Штаты и экономические районы Бразилии для справки</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-812c-904c-d1df52761bbb" class="">
+</p></div></div></div></div></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8191-9fe2-c96614be2382" class=""><strong><span style="border-bottom:0.05em solid">Сельскохозяйственные земли занимают около 30% от площади Бразилии. </span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-817a-a358-e2dc3d394196" class=""><strong><span style="border-bottom:0.05em solid">Основными сельскохозяйственными районами являются Юг и Юго-восток страны</span></strong> (зоны субтропического климата). На их долю приходится три четверти всего сельскохозяйственного производства страны (в стоимостном эквиваленте).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81e0-b577-f5819346c51e" class="">Средний Запад и Северо-Восток специализируются на животноводстве (как интенсивном, так и экстенсивном (пастбищном)). Северо-Восток слабо пригоден для земледелия ввиду аридности климата (природная зона Каатинги).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8103-84c4-d2fa7a699b99" class="">На Севере страны (в зоне Экваториальных лесов Амазонии) ведение сельского хозяйства осложняется низкой плотностью населения и плохой развитостью инфраструктуры, а также низким плодородием почв. </p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-812e-a2d7-e65327bd8165" class="">Экспортные культуры (кофе, какао, сахарный тростник) выращиваются на плантациях в прибрежных районах страны (так как экспорт преимущественно осуществляется через морские порты).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-818c-9924-cf985736d518" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-816a-8e31-d10880e3528b" class=""><strong><span style="border-bottom:0.05em solid">Штаты лидеры по выращиванию основных культур:</span></strong></p></div><div style="display:contents" dir="ltr"><table id="1c73e57c-5871-8101-a866-ded4bdacc8d5" class="simple-table"><tbody><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-816c-8606-e7fba60cae5d"><th id="Dlxh" class="simple-table-header-color simple-table-header">Зерновые (Пшеница, Рис, Кукуруза, Ячмень, Овёс)</th><td id="GO\w" class="">Риу-Гранди-ду-Сул</td></tr></div><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-8197-b509-e4c218f390bd"><th id="Dlxh" class="simple-table-header-color simple-table-header">Кофе (арабика)</th><td id="GO\w" class="">Минас-Жерайс</td></tr></div><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-8130-a183-eb5887978b7b"><th id="Dlxh" class="simple-table-header-color simple-table-header">Кофе (робуста)</th><td id="GO\w" class="">Эспириту-Санту</td></tr></div><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-8162-8bfa-f5df277d6311"><th id="Dlxh" class="simple-table-header-color simple-table-header">Сахарный тростник</th><td id="GO\w" class="">Сан-Паулу</td></tr></div><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-8111-9a01-db50f6df20ce"><th id="Dlxh" class="simple-table-header-color simple-table-header">Соя</th><td id="GO\w" class="">Мату-Гросу</td></tr></div><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-8191-a1c8-d33d4b7cb643"><th id="Dlxh" class="simple-table-header-color simple-table-header">Табак</th><td id="GO\w" class="">Риу-Гранди-ду-Сул</td></tr></div><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-8111-82a4-fd0acec5cd29"><th id="Dlxh" class="simple-table-header-color simple-table-header">Виноград и Вино</th><td id="GO\w" class="">Риу-Грани-ду-Сул</td></tr></div><div style="display:contents" dir="ltr"><tr id="1c73e57c-5871-8171-8948-d1e2d8ee2fbb"><th id="Dlxh" class="simple-table-header-color simple-table-header">Хлопчатник</th><td id="GO\w" class="">Мату-Гросу</td></tr></div></tbody></table></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-813a-8668-ce94c308052c" class="">Из экзотики - Бразилия занимает второе место в мире (после РФ) по общей площади лесов.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a3-9d07-d4f34bbf1a1f" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-818c-be1e-cbd821c30416" class="">В стране остро стоят экологические проблемы, связанные с сельским хозяйством. например, предприятия сельского хозяйства здесь суммарно вносят в почву больше пестицидов, чем в любой другой стране мира (см. график ниже).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8131-bc2b-f7edbebdacca" class="">Также нельзя не упомянуть стремительное сокращение площади лесов, вызванное подсечно-огневым земледелием, а также деградацию почв из-за перевыпаса скота и монокультурного земледелия.</p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81f9-8d2c-e7b42063291b" class="image"><a href="image%204.png"><img style="width:528px" src="image%204.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-816c-9ca1-ed82b5297266" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f4-ac4a-edb2227c3388" class="">Хоть страна и является одним из главных мировых экспортеров продовольственных товаров, обеспеченность населения продовольствием здесь далека от идеала. <strong><span style="border-bottom:0.05em solid">Около трети населения Бразилии страдает от нехватки продовольствия.</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8155-890c-fb271fde038f" class="">
+</p></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-816a-98d7-e48fc57f89dd" class="">Аргентина</h2></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d1-9c13-ed0fe7617c0e" class="">Доля с/х в ВВП - менее 10%</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c7-87e9-e2c662ccfe56" class="">При этом более половины аргентинского экспорта составляет именно продукция сельского хозяйства (основные экспортные культуры - соя, пшеница и кукуруза). Основной партнер по экспорту - Бразилия, но значительны также поставки в Китай, США, Европу, Чили.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8173-a467-ede3146bfb9b" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f4-b820-c39143285a25" class="">Аргентина входит в пятерку крупнейших производителей следующих культур:</p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81ea-b556-c9888f97ee92" class="bulleted-list"><li style="list-style-type:disc">Соя (3 место после США и Бразилии)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81e4-bf10-ed66bfc2a237" class="bulleted-list"><li style="list-style-type:disc">Подсолнечник (3 место поле РФ и Украины)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8116-a7a7-fdbfd93c600e" class="bulleted-list"><li style="list-style-type:disc">Кукуруза (4 место после США, Китая и Бразилии)</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-817a-8df5-ebc54fd9d91f" class="">И в десятку крупнейших производителей:</p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81db-9321-c7ef1a9c032c" class="bulleted-list"><li style="list-style-type:disc">Хлопка</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8180-be8b-cc8be2a740ab" class="bulleted-list"><li style="list-style-type:disc">Табака</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8122-a23e-f661883e2ab4" class="bulleted-list"><li style="list-style-type:disc">Ячменя</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-812e-838e-cc2c9f681821" class="bulleted-list"><li style="list-style-type:disc">Винограда</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81e5-a6e5-dd29b0f7bf58" class="">Также Аргентина - четвертый крупнейший производитель говядины в мире (после США, Бразилии и Китая). И это при населении в 47 млн чел. Неудивительно, что значительная часть аргентинской говядины идет на экспорт (в частности, в Европу. В частности, мраморная).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8170-a233-f8672e19117a" class="">Из экзотики - в Аргентине производят ОГРОМНОЕ количество мёда. Больше - только в Китае и Турции.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b1-9b5c-edc962412aca" class="">
+</p></div><div style="display:contents" dir="auto"><div id="1c73e57c-5871-819e-951e-f80aad5262a4" class="column-list"><div style="display:contents" dir="auto"><div id="1c73e57c-5871-8161-9e10-dc205a287819" style="width:37.5%" class="column"><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8109-bcba-eac8b7ae4a7e" class="image"><a href="image%205.png"><img style="width:336px" src="image%205.png"/></a><figcaption>Карта провинций Аргентины для справки</figcaption></figure></div></div></div><div style="display:contents" dir="auto"><div id="1c73e57c-5871-817f-8fd5-d224ea0d4665" style="width:62.5%" class="column"><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81da-b1fb-f88f647e548a" class="image"><a href="image%206.png"><img style="width:480px" src="image%206.png"/></a><figcaption>Климатические зоны Аргентины для справки</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8199-a245-f6c7d9f157a3" class="">
+</p></div></div></div></div></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b7-a2c5-f8f8d1410ee1" class=""><strong><span style="border-bottom:0.05em solid">Немного географии с/х Аргентины:</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a2-a6ce-ee16c5df6399" class="">Весь запад страны - горы и предгорья. В основном, это зона пастбищного животноводства. При этом климат западного макросклона Анд (часть которого расположена на территории Аргентины) гораздо более засушлив, чем климат западного. В восточных предгорьях Анд растут виноградники. Вино - важная статья экспорта страны. Важнейшие регионы виноградарства и виноделия - провинции Рио-Негро, Неукен и Мендоса </p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8158-9555-dd233eacf50d" class="">Северо-восток страны имеет достаточно влажный субтропический климат. Местное сельское хозяйство специализируется на выращивании хлопка, табака, сахарного тростника. Особенно оно развито в провинциях Тукуман и Чако.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-812c-91da-c22e261cc1ee" class="">Важнейшие регионы мясного животноводства - провинции Буэнос-Айрес и Санта-Фе. Также именно в центральной части Аргентины расположены основные пахотные земли под зерновыми и соей.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-816a-b774-ff54bb268b3c" class="">На юге страны расположена большая Патагонская пустыня и окружающие ее семиаридные территории, интенсивного сельского хозяйства там, по понятным причинам, не ведется.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d5-9a70-f2b903e5ae6f" class="">
+</p></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-81b3-a1f5-d3e2eece6da6" class="">Китай</h2></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81da-90af-e98dc7ab8744" class=""><strong><span style="border-bottom:0.05em solid">Китай - крупнейший в мире производитель, потребитель и импортер сельскохозяйственной продукции.</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8181-8abd-ca6e14294355" class=""><strong><span style="border-bottom:0.05em solid">Китай - крупнейший мировой производитель пшеницы, риса, хлопка, чая, множества плодово-овощных культур.</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81fe-a922-eb0234885221" class="">В сельском хозяйстве занято более 15% населения страны (это в два раза больше, чем всё население РФ).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-819f-af97-f5e25014d768" class=""><strong><span style="border-bottom:0.05em solid">Доля сельскохозяйственных угодий составляет всего около 15% от площади страны.</span></strong> Очень остро стоит проблема нехватки пахотных земель. Из-за этого обеспечение населения продовольствием - одна из главных экономических проблем Китая. </p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-816e-a86a-c045acd9042a" class="">Коллективизация сельского хозяйства была проведена в стране в начале 1950-ых годов (после победы коммунистической партии в гражданской войне). К сожалению, на первых порах это привело к снижению его эффективности и в итоге стало причиной Великого Китайского Голода, который за период 1959-1961 годов унес, по разным оценкам, от 14 до 50 млн жизней.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f5-a80f-f976fba984c8" class=""><strong><span style="border-bottom:0.05em solid">Китай вынужден вести очень интенсивное сельское хозяйство. </span></strong>В частности, среди стран, представленных в этом конспекте, Китай лидирует по количеству удобрений, вносимых на один гектар пахотной земли.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b9-b2ee-cd6104f61bde" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8167-9cd3-f37a4bca1aab" class="image" style="text-align:left"><a href="image%207.png"><img style="width:576px" src="image%207.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-812a-bd09-e9c626a2285c" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8109-8c89-eb5149754c8a" class="image" style="text-align:left"><a href="image%208.png"><img style="width:576px" src="image%208.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ce-adf1-d174c6df40c8" class=""><strong><span style="border-bottom:0.05em solid">Основные растениеводческие районы Китая:</span></strong></p></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81f4-bd2d-f8c2e7797b2e" class="numbered-list" start="1"><li><strong><span style="border-bottom:0.05em solid">Район производства пшеницы, кукурузы и сои.</span></strong> Расположен на Северо-Востоке страны (провинции Гирин, Ляонин, Хэбэй, Шаньси)</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81c6-9134-e0450f8afb82" class="numbered-list" start="2"><li><strong><span style="border-bottom:0.05em solid">Зерноводческо-хлопководческий район</span></strong> (Великая Китайская равнина, в основном провинции Цзянсу, Хубэй, Шаньси)</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8154-86e5-eec30cbae45a" class="numbered-list" start="3"><li><strong><span style="border-bottom:0.05em solid">Район, специализирующийся на рисоводстве</span></strong> (Бассейн Янцзы, провинции Юньнань, Гуйчжоу, Сычуань)</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8183-8560-d37c6c26f82f" class="numbered-list" start="4"><li><strong><span style="border-bottom:0.05em solid">Район тропического климата</span></strong> на Юго-востоке страны (специализируется на производстве риса и чая. Провинции Цзянси, Чжэцзян, Фуцзянь)</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81c4-a3d1-e49460905aae" class="numbered-list" start="5"><li><strong><span style="border-bottom:0.05em solid">Район пастбищного животноводства с очаговым растениеводством</span></strong> (Северо-запад страны и Внутренняя Монголия. Есть земледелие, но оно носит оазисный характер)</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81b4-be6c-cf4f14e0f45d" class="numbered-list" start="6"><li><strong><span style="border-bottom:0.05em solid">Район отгонного животноводства</span></strong> (Тибет и окрестности)</li></ol></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f9-a2fe-f94d9ade9db5" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8129-8847-c1a261cd7a24" class=""><strong><span style="border-bottom:0.05em solid">Граница пшеница-рис проходит примерно по широте Шанхая.</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-814f-9019-fa87cabf3b98" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8162-8d81-e83986a485d8" class=""><strong><span style="border-bottom:0.05em solid">Спрос на мясо в стране исторически относительно невысок</span></strong>, хотя в последние годы стремительно растет (в особенности на свинину). Молочное скотоводство достаточно слабо распространено в стране (в частности из-за огромной доли населения с непереносимостью лактозы).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f2-8aa3-df813eb840ba" class="">Китай лидирует в мире по объемам вылова дикой рыбы (более трети от общемирового)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-816e-9d8e-d4cfa2031217" class="">Из экзотики - в стране распространено разведение черепах с целью употребления в пищу. Да и вообще, китайцы суют в рот все, что движется. Летучих мышей, например.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b9-ac29-f08db5646a3f" class="">
+</p></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-81b2-870f-c5125ddc383e" class="">Индия</h2></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-819d-949b-d6a40c4bd1c0" class=""><strong><span style="border-bottom:0.05em solid">Более 40% населения страны (т.е. более 600 млн чел.) занято в сельском хозяйстве</span></strong>. Вклад с/х в ВВП страны превышает 20%.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-817d-a98e-fc6e6399c7cc" class="">В Индии более 80% объема сельхозпродукции производит растениеводство.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a9-8e94-ef5fb0f52caf" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8144-9250-db60564f0f8f" class="">Индия занимает первое-второе место в мире (вместе с США) по площади посевных площадей (в абсолютных единицах), <strong><span style="border-bottom:0.05em solid">пахотные угодья занимают около 51% территории страны</span></strong>.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8140-b47f-c6aa0d91d30f" class="">Страна способна не только прокормить свое огромное население, но и стать одним из крупнейших мировых экспортеров сельхозпродукции в случае повышения эффективности сельского хозяйства. Сейчас же эта самая производительность оставляет желать лучшего (по урожайности риса и пшеницы Индия примерно в 2.5-3 раза отстает от развитых стран)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c4-bec4-cd21dfbcc8b4" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8168-8724-f5b787d5c459" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81e7-9b76-c13d081214ab" class=""><strong><span style="border-bottom:0.05em solid">По общему объёму сельхозпроизводства страна уступает только Китаю.</span></strong></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-816a-abe8-fe5ca29b3f5b" class=""><strong><span style="border-bottom:0.05em solid">Индия является мировым лидером по выращиванию многих видов фруктов, овощей и специй</span></strong>, например:</p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81db-b559-e9185354c1e4" class="bulleted-list"><li style="list-style-type:disc">Бананов</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81da-be0b-f62994b355d8" class="bulleted-list"><li style="list-style-type:disc">Лимонов</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81b0-a53d-f70fde78a480" class="bulleted-list"><li style="list-style-type:disc">Манго</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81fe-9988-e24e568a6897" class="bulleted-list"><li style="list-style-type:disc">Бобовых</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81ce-8644-de4c14f7ccce" class="bulleted-list"><li style="list-style-type:disc">Перца Чили</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-814c-9462-e4802f4e03b3" class="bulleted-list"><li style="list-style-type:disc">Орехов Кешью</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8141-8069-d303d2fed11e" class=""><strong><span style="border-bottom:0.05em solid">Также страна лидирует в мире по поголовью крупного рогатого скота</span></strong> (причем здесь это не только священные коровки, но и вполне мирские буйволы).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8154-a9c1-fb8db83f1db4" class=""><strong><span style="border-bottom:0.05em solid">По выращиванию двух из трёх “Главных хлебов человечества” (пшеницы и риса) Индия занимает второе место в мире после Китая</span></strong>.</p></div><div style="display:contents" dir="auto"><div id="1c73e57c-5871-8111-804f-e7e0528af606" class="column-list"><div style="display:contents" dir="auto"><div id="1c73e57c-5871-81e4-8c0a-e77e3e87ddc6" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8106-a388-eb0186ca608b" class="image" style="text-align:left"><a href="image%209.png"><img style="width:480px" src="image%209.png"/></a><figcaption>Карта АТД Индии для справки</figcaption></figure></div></div></div><div style="display:contents" dir="auto"><div id="1c73e57c-5871-8122-bfee-f63acbd4cc5e" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81b0-a49c-f492aa7dd77d" class="image"><a href="image%2010.png"><img style="width:384px" src="image%2010.png"/></a><figcaption>Упрощенная климатическая карта Индии для справки</figcaption></figure></div></div></div></div></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ef-8541-f6a69bb850a8" class="">В отличие от Китая, в Индии нет четкой границы пшеница-рис. Жители разных регионов страны отдают предпочтение одной из этих культур, руководствуясь не только климатическими, но и культурными особенностями (тут вспоминаем, что Индия ГОРАЗДО более многонациональная страна, чем Китай).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ee-8156-eb7a56bb83eb" class="">Рис более распространен в Центральной и Восточной (самых густонаселенных) частях страны (в особенности штаты Западная Бенгалия и Уттар-Прадеш), а также на востоке полуострова Индостан (Андхра-Прадеш). Пшеница же распространена на Севере (В частности, штат Пенджаб называют “Хлебной корзиной” страны) и Западе.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d6-9cdf-f39c49718960" class=""><em><span style="border-bottom:0.05em solid">Примечание: </span></em><em>штат Уттар-Прадеш лидирует среди АТЕ страны по производству И риса, И пшеницы. Это обусловлено огромным населением (это крупнейшая по населению АТЕ мира, в ней живет более 200 млн человек).</em></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8168-b3d4-ec365bd91c65" class="">Также есть территории, в которых население предпочитает экзотические “хлеба”. Например, на плоскогорье Декан (например, штаты Махараштра и Мадхья-Прадеш) особое место на столе занимает <strong><span style="border-bottom:0.05em solid">сорго</span></strong> (по его производству, кстати, Индия лидирует в мире), а на полуострове Кач и в некоторых других районах штатов Раджастхан и Гуджарат жители отдают предпочтение <strong><span style="border-bottom:0.05em solid">овсу</span></strong> (в первую очередь потому что это самый неприхотливый злак, а климат этих областей засушлив).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8121-9146-ecefd7d2bc86" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8126-9f66-cef75d7b89b2" class="">Крайний Юг страны (Карнатака, Тамилнад и Керала) специализируется на выращивании <strong><span style="border-bottom:0.05em solid">чая и хлопка</span></strong> (по обеим культурам Индия - вторая в мире после Китая)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8171-8a64-e18468c143d2" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8178-87df-ffe8bbdebbff" class="">В Индии фактически нет законодательства, ограничивающего использование особо опасных удобрений и пестицидов, их чрезмерное использование вызывает проблемы со здоровьем, в частности, раковые заболевания среди местных фермеров.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d2-9291-c79a2acd85a2" class="">Существенной проблемой для сельского хозяйства во многих областях страны (в особенности на северо-западе) является острая нехватка пресной воды.</p></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-8143-a637-d0932ecb2c16" class="">Пакистан</h2></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8193-a858-f1ff791a85c9" class="">В с/х занято около 42% жителей страны (меньше, чем в Индии), отрасль генерирует 24% ВВП.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8188-8b53-f1e00a43c31c" class="">В отличие от Индии, доля животноводства и растениеводства в структуре сельхозпроизводства примерно одинакова.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8165-a4f6-f19de4250596" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d7-9935-e08b151a62d9" class="">Значительную часть страны занимают аридные и семиаридные территории (пустыни Тар, Холистан, Тал и Каран), а также горы. при этом страна обладает огромным населением (&gt;240млн чел.), которое надо прокормить. </p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8109-ac7b-fe36e4011a4f" class="">Поэтому на пригодных для земледелия территориях (долина Инда и окрестности) активно ведется достаточно интенсивное сельское хозяйство. Но даже здесь воды не хватает, поэтому большая часть сельхозугодий орошается (по доле орошаемых земель Пакистан занимает первое место в мире).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-819b-bc04-c3a97b76deee" class="">Главный хлеб в Пакистане - пшеница. Но роль риса также высока.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8109-b560-dcf2d3ccf474" class="">
+</p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81cf-8d72-ff5ef12f78a5" class="image" style="text-align:left"><a href="image%2011.png"><img style="width:624px" src="image%2011.png"/></a><figcaption>Карта землепользования в Пакистане</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c8-baf3-e5bfc99fd028" class="">Главная сельскохозяйственная провинция страны - Пенджаб</p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81e1-960b-d3ce24e771c9" class="image" style="text-align:left"><a href="image%2012.png"><img style="width:432px" src="image%2012.png"/></a><figcaption>Пенджаб на карте страны</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81e0-a459-cb6e07d92563" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-814d-b812-e83658c371f8" class="">Также важными экспортными отраслями с/х являются производства сахарного тростника, хлопка, рыболовство и аквакультура, манго.</p></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-8150-9b3d-c271e7e45e5c" class="">Индонезия</h2></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c3-8d86-c772dbebfda1" class="">Доля населения, занятого в с/х, составляет более 40%. При этом вклад сельского хозяйства в ВВП - менее 15%.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c8-9eae-d8853a80c004" class="">Важные экспортные культуры - масличная пальма, гевея, кофе, какао и проч.  - выращиваются крупными плантационными хозяйствами, а в ЛПХ население выращивает рис, кукурузу, овощи и фрукты.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-813f-a77c-f8064c721f44" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8138-a4df-de5bd3a632bd" class="">Индонезия занимает первое место среди стран мира по выращиванию:</p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81da-9c3a-ccd8130966b5" class="bulleted-list"><li style="list-style-type:disc">Масличной пальмы</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81da-85c4-d54ed4f2409e" class="">Второе - по выращиванию:</p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-816c-98e2-e00936d9c6f2" class="bulleted-list"><li style="list-style-type:disc">Гевеи (дерева, из сока которого получают натуральный каучук) (после Таиланда)</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-816d-b1ce-e865d680cb26" class="">Третье по выращиванию</p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81fc-a5e6-ddc657127328" class="bulleted-list"><li style="list-style-type:disc">Риса</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81cf-9183-cad556af5c1c" class="bulleted-list"><li style="list-style-type:disc">Какао</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8109-96d9-d5e5ab0fd9dc" class="bulleted-list"><li style="list-style-type:disc">Кофе</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81bb-8e30-d5d54eee20cd" class="">Входит в пятерку по выращиванию табака.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8148-90de-d792cd1e12b0" class="">Индонезия является крупнейшим в мире производителем специй (в частности архипелаг Молуккских островов не зря именуется островами пряностей).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81dd-ac90-e1c1784d2987" class="">Также страна занимает второе место после Китая по объемам вылова дикой рыбы (Это объясняется островным положением страны и культурными особенностями).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8123-b494-e60ace944a67" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-817a-91d2-ff0e0f50cbf6" class="">Главным (и практически единственным) хлебом для населения Индонезии является рис. При этом страна импортирует его в больших количествах из соседних стран, так как сельскохозяйственных угодий страны не хватает, чтобы прокормить огромное население (280 млн чел.)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d8-a092-c98ce110fa35" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8110-b8b3-d7f747398bc4" class="">Плантации масличной пальмы в стране занимают около 6 млн гектаров и их площадь постоянно увеличивается за счет подсечно-огневого земледелия. По темпам уменьшения площади лесов Индонезия уступает только Бразилии и ДРК. Пожары приводят к масштабным задымлениям, а также уменьшению ареалов обитания редких видов животных и растений. Также выращивание масличной пальмы, как правило, монокультурное, что приводит к истощению почвы и подстегивает подсечно-огневую практику.</p></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-81e3-bf72-cb4351dca8d2" class="">Австралия</h2></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-810f-832b-cb61d6b8709f" class="">Доля сельского хозяйства в ВВП Австралии составляет 12%, что очень много для развитой страны.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-819e-af64-f4b9e58c5cfa" class="">В отраслевой структуре сильно преобладает животноводство.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-818d-a791-e951a0ea1a13" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-811e-8714-f4e1ebd87be2" class="">Сельскохозяйственные земли занимают почти половину площади страны. Большая их часть - это пастбища полупустынных территорий. Пашня занимает всего около 4% континента.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8147-8b85-ff662cb4580b" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8192-a917-cb3d48930121" class="">Важнейшая отрасль сельского хозяйства - мясное скотоводство. При этом более 60% его продукции идет на экспорт. Страна занимает второе место в мире после Бразилии по объемам экспорта говядины. Главный потребитель австралийской говядины - Индонезия.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8162-bd01-e10437f5d5a5" class="">Очень важной отраслью также является разведение овец. Причем и на мясо, и на шерсть</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81bf-8c9b-cceb8c389e32" class="">Также важную роль играет рыболовство и аквакультура</p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81ae-a6f3-d8e141c00326" class="image" style="text-align:left"><a href="image%2013.png"><img style="width:672px" src="image%2013.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81e7-bd85-d3f0e5a4fc27" class="">
+</p></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-81cb-a2f9-d5a554bb25fc" class="">Европейский Союз</h2></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c5-81de-ed1511558f6a" class="">В ЕС в сельском хозяйстве занято менее 5% населения, отрасль генерирует менее 2% ВВП.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f2-bef1-d09fec30a375" class="">Сельское хозяйство очень интенсивное и высокоэффективное. Несмотря на это, многие страны ЕС являются нетто-импортерами продовольствия (например, Великобритания - третий в мире крупнейший импортер продукции сельского хозяйства после Китая и Японии). </p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81bf-89b5-c475a20a0fb2" class="">Совершенно особое положение занимают Нидерланды и Бельгия. В этих странах расположены крупнейшие порты Евросоюза (Роттердам и Антверпен, соответственно), куда привозятся продукты питания со всего мира. Эти страны <strong><span style="border-bottom:0.05em solid">реэкспортируют</span></strong> продовольственные товары в остальные страны ЕС. Масштаб этого процесса колоссальный (Нидерланды - второй в мире экспортер продукции сельского хозяйства после США).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81fb-a844-c9fa187f9352" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8118-a9c1-d1e994d8e8c6" class="">Для стран ЕС (как и в целом для развитых стран) характерно <strong><span style="border-bottom:0.05em solid">преобладание животноводства над растениеводством</span></strong> (в Германии 70 на 30, например). </p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81fb-89fd-c67d07e69f39" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f0-96a8-e0c055c6a5bc" class=""><strong><span style="border-bottom:0.05em solid">Главный хлеб в ЕС - пшеница.</span></strong> По ее выращиванию лидирует Франция (занимая 6-е место в мире). Также высок спрос на необычные (в мировых масштабах) злаки, который порождает предложение. Так, например, Германия является мировым лидером по выращиванию <strong><span style="border-bottom:0.05em solid">ржи </span></strong>(Кроме нее в топ-5 Польша и Дания); Франция и Германия входят в пятерку крупнейших производителей ячменя, а Польша и Испания - овса.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a9-90b2-ed6b984a0987" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a8-b7e8-c49ca8a3d174" class="">Франция и Бельгия являются мировыми лидерами по выращиванию <strong><span style="border-bottom:0.05em solid">льна-долгунца</span></strong> (Франция обеспечивает три четверти мирового производства). Занятно, что ни одна европейская страна при этом не входит в десятку крупнейших производителей льняных тканей (слишком дорогая рабочая сила).</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8127-bf34-f3de5f314fb0" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f5-9014-fb7fe6eaad7a" class="">Вообще для некоторых стран ЕС характерна узкая (и не всегда очевидная) сельскохозяйственная специализация. Так, например, Польша является третьим-четвертым в мире производителем яблок, обгоняя Россию и Индию (!)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8179-9244-f9349d384088" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8127-b000-e27a991285e2" class="">Нельзя, разумеется, обойти стороной <strong><span style="border-bottom:0.05em solid">средиземноморский регион</span></strong> с его крайне благоприятными агроклиматическими условиями. Это крупный район производства:</p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-810c-b565-e5f30636198a" class="bulleted-list"><li style="list-style-type:disc">Фруктов (в частности, цитрусовых). Испания и Италия входят в пятерку крупнейших производителей цитрусов в мире</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81b7-b050-ef354d67fcba" class="bulleted-list"><li style="list-style-type:disc">Оливы (В тройке крупнейших мировых производителей - Испания, Греция и Италия)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8170-bd6c-fed2aa5a72b3" class="bulleted-list"><li style="list-style-type:disc">Специй (тимьян, розмарин и проч.)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8119-a8e2-f7f8f47f1c2a" class="bulleted-list"><li style="list-style-type:disc">Винограда и вин<div style="display:contents" dir="auto"><p id="1c73e57c-5871-813a-b246-c85cf32d9b85" class="">Из неожиданного: Паданская низменность - крупный район выращивания риса.</p></div></li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8166-bf97-d0040fa10fc5" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8167-82d9-caa39df4f203" class="">Из-за высокой стоимости рабочих рук на сельскохозяйственных предприятиях стран ЕС широко используется наемный труд мигрантов (многие из них приезжают на сезон сбора урожая, а потом уезжают обратно). Такими подработками еще лет пять назад массово занимались граждане РФ, РБ и Украины.</p></div></div></article><span class="sans" style="font-size:14px;padding-top:2em"></span></body></html>
